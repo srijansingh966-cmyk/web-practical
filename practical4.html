@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Marks Calculator — Practical 4</title>
+  <link rel="stylesheet" href="css/practical4.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>Student Marks Calculator</h1>
+    <p>Interactive JavaScript tool to compute total marks, percentage &amp; grade</p>
+    <a class="back-link" href="index.html">&larr; Back to All Practicals</a>
+  </header>
+
+  <main class="wrapper">
+    <section class="card" aria-labelledby="form-heading">
+      <h2 id="form-heading">Enter Student Details</h2>
+      <form id="marks-form" novalidate>
+        <div class="field">
+          <label for="student-name">Student Name</label>
+          <input type="text" id="student-name" placeholder="e.g., Srijan Singh" required>
+        </div>
+
+        <div class="subjects-grid">
+          <div class="field">
+            <label for="sub1">Mathematics (0–100)</label>
+            <input type="number" id="sub1" min="0" max="100" step="0.5" placeholder="Enter marks" required>
+          </div>
+          <div class="field">
+            <label for="sub2">Data Structures (0–100)</label>
+            <input type="number" id="sub2" min="0" max="100" step="0.5" placeholder="Enter marks" required>
+          </div>
+          <div class="field">
+            <label for="sub3">Web Development (0–100)</label>
+            <input type="number" id="sub3" min="0" max="100" step="0.5" placeholder="Enter marks" required>
+          </div>
+          <div class="field">
+            <label for="sub4">Computer Networks (0–100)</label>
+            <input type="number" id="sub4" min="0" max="100" step="0.5" placeholder="Enter marks" required>
+          </div>
+          <div class="field">
+            <label for="sub5">Operating Systems (0–100)</label>
+            <input type="number" id="sub5" min="0" max="100" step="0.5" placeholder="Enter marks" required>
+          </div>
+        </div>
+
+        <div id="error-box" class="error-box" role="alert" hidden></div>
+
+        <div class="actions">
+          <button type="button" id="calculate-btn" class="btn-primary">Calculate Result</button>
+          <button type="button" id="reset-btn" class="btn-secondary">Reset</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="result-card" class="card result-card" aria-live="polite" hidden>
+      <h2>Result Summary</h2>
+      <div class="result-header">
+        <p>Student Name: <strong id="out-name"></strong></p>
+        <span id="out-grade-badge" class="grade-badge"></span>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-box">
+          <span class="stat-label">Total Marks</span>
+          <strong id="out-total" class="stat-value"></strong>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Percentage</span>
+          <strong id="out-percentage" class="stat-value"></strong>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Grade</span>
+          <strong id="out-grade" class="stat-value"></strong>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Status</span>
+          <strong id="out-status" class="stat-value"></strong>
+        </div>
+      </div>
+
+      <p id="out-remark" class="remark"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Web Development Laboratory (RU-100-01-00002-V2) &bull; Practical 4</p>
+  </footer>
+
+  <script src="js/practical4.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Cultural dance performance silhouettes on stage">
+  <defs>
+    <linearGradient id="dBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c2d12"/>
+      <stop offset="50%" stop-color="#c2410c"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#dBg)"/>
+  <!-- Stage arcs -->
+  <circle cx="320" cy="210" r="150" fill="#fef3c7" opacity="0.18"/>
+  <circle cx="320" cy="210" r="105" fill="#fef3c7" opacity="0.22"/>
+  <circle cx="320" cy="210" r="62" fill="#fef9c3" opacity="0.32"/>
+  <!-- Confetti -->
+  <rect x="96" y="84" width="12" height="12" rx="2" fill="#fde047" transform="rotate(24 102 90)"/>
+  <rect x="520" y="72" width="14" height="14" rx="2" fill="#ffffff" opacity="0.8" transform="rotate(-18 527 79)"/>
+  <circle cx="170" cy="128" r="7" fill="#fca5a5"/>
+  <circle cx="468" cy="134" r="8" fill="#fef08a"/>
+  <rect x="430" y="64" width="10" height="22" rx="5" fill="#fed7aa" transform="rotate(35 435 75)"/>
+  <rect x="190" y="66" width="10" height="22" rx="5" fill="#fef08a" transform="rotate(-30 195 77)"/>
+  <!-- Trophy / Crown icon in center -->
+  <path d="M272 252 L284 186 L320 218 L356 186 L368 252 Z" fill="#fef9c3"/>
+  <circle cx="284" cy="178" r="9" fill="#ffffff"/>
+  <circle cx="320" cy="164" r="10" fill="#ffffff"/>
+  <circle cx="356" cy="178" r="9" fill="#ffffff"/>
+  <rect x="272" y="256" width="96" height="14" rx="7" fill="#fef08a"/>
+  <!-- Decorative wave ribbon -->
+  <path d="M0 304 Q120 250 240 296 T480 288 T640 296 L640 400 L0 400 Z" fill="#431407"/>
+  <!-- Badge -->
+  <rect x="32" y="28" width="160" height="36" rx="18" fill="#ea580c" stroke="#fed7aa" stroke-width="2"/>
+  <text x="112" y="51" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">CULTURAL GALA</text>
+  <text x="320" y="362" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#fff7ed" text-anchor="middle">Natya Utsav — Grand Stage Showcase</text>
+</svg>

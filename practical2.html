@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UtsavTech 2027 — Annual College Fest</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.65;
+      color: #1f2937;
+      background-color: #f8fafc;
+    }
+    header {
+      background: linear-gradient(135deg, #312e81, #7c3aed, #db2777);
+      color: #ffffff;
+      padding: 3rem 1.25rem;
+      text-align: center;
+    }
+    header h1 { font-size: 2.35rem; letter-spacing: 0.5px; }
+    header .subtitle {
+      font-size: 1.1rem;
+      color: #fce7f3;
+      margin-top: 0.4rem;
+    }
+    header .meta {
+      display: inline-block;
+      margin-top: 1rem;
+      background: rgba(255, 255, 255, 0.16);
+      padding: 0.4rem 1.1rem;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+    nav {
+      background-color: #1e1b4b;
+      padding: 0.85rem 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      text-align: center;
+    }
+    nav a {
+      color: #f1f5f9;
+      text-decoration: none;
+      margin: 0 0.85rem;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: #f472b6; }
+    main {
+      max-width: 1040px;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+    }
+    section {
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 1.85rem;
+      margin-bottom: 1.75rem;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+    }
+    h2 {
+      color: #4c1d95;
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      border-left: 5px solid #db2777;
+      padding-left: 0.75rem;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.2rem;
+      margin-top: 0.75rem;
+    }
+    figure {
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      overflow: hidden;
+      background-color: #f8fafc;
+    }
+    figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    figcaption {
+      padding: 0.7rem 0.85rem;
+      font-size: 0.9rem;
+      color: #334155;
+      text-align: center;
+      font-weight: 500;
+    }
+    .audio-box {
+      background-color: #f5f3ff;
+      border: 1px solid #ddd6fe;
+      border-radius: 10px;
+      padding: 1.25rem;
+      margin-top: 0.5rem;
+    }
+    .audio-box p { margin-bottom: 0.75rem; color: #4c1d95; font-weight: 600; }
+    audio { width: 100%; max-width: 520px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.5rem;
+    }
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 0.75rem 0.9rem;
+      text-align: left;
+    }
+    th {
+      background-color: #4c1d95;
+      color: #ffffff;
+    }
+    tr:nth-child(even) td { background-color: #f5f3ff; }
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .highlight-card {
+      background-color: #fdf2f8;
+      border: 1px solid #fbcfe8;
+      border-radius: 8px;
+      padding: 1rem;
+    }
+    .highlight-card h3 { color: #9d174d; margin-bottom: 0.35rem; font-size: 1.05rem; }
+    footer {
+      background-color: #1e1b4b;
+      color: #e2e8f0;
+      text-align: center;
+      padding: 1.5rem 1rem;
+      margin-top: 2rem;
+      font-size: 0.92rem;
+    }
+    footer a { color: #f9a8d4; }
+    @media (max-width: 780px) {
+      .gallery-grid, .highlights { grid-template-columns: 1fr; }
+      header h1 { font-size: 1.85rem; }
+      nav a { margin: 0 0.5rem; font-size: 0.88rem; }
+      table { font-size: 0.88rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>UtsavTech 2027</h1>
+    <p class="subtitle">Annual Inter-Collegiate Technology &amp; Cultural Festival</p>
+    <p class="meta">15 – 17 February 2027 &bull; Rungta International Skills University, Bhilai</p>
+  </header>
+
+  <nav aria-label="College Fest Sections">
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#media">Fest Audio</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#contact">Contact</a>
+    <a href="index.html">&larr; All Practicals</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About the Fest</h2>
+      <p>
+        <strong>UtsavTech 2027</strong> is the flagship three-day techno-cultural festival hosted by the
+        School of Computer Science and Engineering at Rungta International Skills University, Bhilai.
+        Bringing together over 1,500 students from campuses across the region, the fest celebrates
+        innovation, creativity, teamwork, and live performance.
+      </p>
+      <div class="highlights">
+        <article class="highlight-card">
+          <h3>20+ Competitions</h3>
+          <p>Hackathons, robotics races, web design sprints, quizzes, and gaming tournaments.</p>
+        </article>
+        <article class="highlight-card">
+          <h3>Cultural Nights</h3>
+          <p>Battle of the bands, classical and freestyle dance showcases, and open mic sessions.</p>
+        </article>
+        <article class="highlight-card">
+          <h3>Workshops &amp; Talks</h3>
+          <p>Hands-on sessions led by industry engineers covering AI, cloud computing, and modern web dev.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2>Event Image Gallery</h2>
+      <p>Snapshots from our signature technical and cultural arenas:</p>
+      <div class="gallery-grid">
+        <figure>
+          <img src="images/fest-tech.svg" alt="CodeSprint 24-hour hackathon arena with glowing laptop code screen" width="640" height="400">
+          <figcaption>CodeSprint 2027 — 24-Hour Hackathon Arena</figcaption>
+        </figure>
+        <figure>
+          <img src="images/fest-music.svg" alt="Rhythm Night live concert stage with equalizer lights and musical notes" width="640" height="400">
+          <figcaption>Rhythm Night — Battle of the Bands Concert</figcaption>
+        </figure>
+        <figure>
+          <img src="images/fest-dance.svg" alt="Natya Utsav cultural gala stage illuminated with warm golden spotlights" width="640" height="400">
+          <figcaption>Natya Utsav — Grand Cultural Dance Showcase</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="media">
+      <h2>Official Fest Anthem &amp; Audio Preview</h2>
+      <div class="audio-box">
+        <p>Listen to the UtsavTech 2027 Opening Jingle (HTML5 Audio Element):</p>
+        <audio controls preload="metadata">
+          <source src="media/fest-anthem.wav" type="audio/wav">
+          Your browser does not support the HTML5 audio element.
+        </audio>
+        <p style="margin-top:0.65rem; font-weight:400; font-size:0.88rem; color:#475569;">
+          Press play to preview the synthesized welcome chime created for the inaugural ceremony.
+        </p>
+      </div>
+    </section>
+
+    <section id="schedule">
+      <h2>Event Schedule</h2>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Event Name</th>
+            <th scope="col">Date</th>
+            <th scope="col">Timing</th>
+            <th scope="col">Venue</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Inaugural Ceremony &amp; Keynote</td>
+            <td>15 Feb 2027</td>
+            <td>09:30 AM – 11:00 AM</td>
+            <td>Main Auditorium</td>
+          </tr>
+          <tr>
+            <td>CodeSprint — 24H Hackathon</td>
+            <td>15 Feb 2027</td>
+            <td>11:30 AM – Next Day 11:30 AM</td>
+            <td>CSE Innovation Lab</td>
+          </tr>
+          <tr>
+            <td>WebCraft UI Design Challenge</td>
+            <td>16 Feb 2027</td>
+            <td>10:00 AM – 01:00 PM</td>
+            <td>Lab Block B, Room 204</td>
+          </tr>
+          <tr>
+            <td>Rhythm Night — Battle of Bands</td>
+            <td>16 Feb 2027</td>
+            <td>06:00 PM – 09:30 PM</td>
+            <td>Open Air Amphitheatre</td>
+          </tr>
+          <tr>
+            <td>Natya Utsav — Cultural Dance Gala</td>
+            <td>17 Feb 2027</td>
+            <td>02:00 PM – 05:00 PM</td>
+            <td>Main Auditorium</td>
+          </tr>
+          <tr>
+            <td>Prize Distribution &amp; Closing Ceremony</td>
+            <td>17 Feb 2027</td>
+            <td>05:30 PM – 07:00 PM</td>
+            <td>Main Auditorium</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="contact">
+      <h2>Registration &amp; Contact</h2>
+      <p>
+        For event registrations, sponsorship inquiries, or student coordinator details, write to
+        <a href="mailto:srijansingh966@gmail.com?subject=UtsavTech%202027%20Inquiry">srijansingh966@gmail.com</a>
+        or visit the Student Activity Centre between 10:00 AM and 4:00 PM on weekdays.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2027 UtsavTech &bull; Rungta International Skills University, Bhilai</p>
+    <p>Web Development Laboratory (RU-100-01-00002-V2) &bull; Practical 2</p>
+  </footer>
+
+</body>
+</html>

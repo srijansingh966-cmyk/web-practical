@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Development Lab — Set C (RU-100-01-00002-V2)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f1f5f9;
+      color: #1e293b;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a, #1d4ed8);
+      color: #ffffff;
+      text-align: center;
+      padding: 2.75rem 1.25rem;
+    }
+    header h1 { font-size: 2rem; margin-bottom: 0.35rem; }
+    header p { color: #dbeafe; font-size: 1rem; }
+    main {
+      flex: 1;
+      max-width: 1020px;
+      width: 100%;
+      margin: 2.25rem auto;
+      padding: 0 1.25rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.35rem;
+    }
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+      transition: transform 0.22s ease, border-color 0.22s ease;
+    }
+    .card:hover { transform: translateY(-5px); border-color: #60a5fa; }
+    .unit {
+      display: inline-block;
+      align-self: flex-start;
+      background-color: #eff6ff;
+      color: #1d4ed8;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 0.22rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+    .card h2 { font-size: 1.2rem; color: #0f172a; margin-bottom: 0.45rem; }
+    .card p { color: #475569; font-size: 0.93rem; flex: 1; margin-bottom: 1.1rem; }
+    .card a {
+      display: inline-block;
+      text-align: center;
+      background-color: #1d4ed8;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      transition: background-color 0.2s;
+    }
+    .card a:hover { background-color: #1e40af; }
+    footer {
+      background-color: #0f172a;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 1.25rem;
+      font-size: 0.9rem;
+    }
+    footer a { color: #38bdf8; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Web Development Laboratory — Set C</h1>
+    <p>Rungta International Skills University, Bhilai &bull; Course Code: RU-100-01-00002-V2</p>
+  </header>
+
+  <main>
+    <section class="grid" aria-label="List of Practicals">
+      <article class="card">
+        <span class="unit">Practical 1 &bull; Unit 1</span>
+        <h2>Personal Profile Webpage</h2>
+        <p>Complete HTML5 document with semantic layout tags, profile image with alt &amp; dimensions, useful website links, email link, and education table.</p>
+        <a href="practical1.html">Open Practical 1 &rarr;</a>
+      </article>
+
+      <article class="card">
+        <span class="unit">Practical 2 &bull; Unit 2</span>
+        <h2>College Fest Information Page</h2>
+        <p>UtsavTech 2027 fest page featuring internal anchor navigation, 3-image gallery with captions, embedded HTML5 audio anthem, and schedule table.</p>
+        <a href="practical2.html">Open Practical 2 &rarr;</a>
+      </article>
+
+      <article class="card">
+        <span class="unit">Practical 3 &bull; Unit 3</span>
+        <h2>Product Showcase (CSS)</h2>
+        <p>TechKart storefront with 4 product cards styled via external CSS, Grid/Flexbox layout, hover transitions, positioned sale badges, and mobile media queries.</p>
+        <a href="practical3.html">Open Practical 3 &rarr;</a>
+      </article>
+
+      <article class="card">
+        <span class="unit">Practical 4 &bull; Unit 4</span>
+        <h2>Student Marks Calculator (JS)</h2>
+        <p>Interactive 5-subject marks calculator with input range validation, conditional grading, <code>addEventListener()</code>, and dynamic DOM result updates.</p>
+        <a href="practical4.html">Open Practical 4 &rarr;</a>
+      </article>
+
+      <article class="card">
+        <span class="unit">Practical 5 &bull; Unit 5</span>
+        <h2>Personal Portfolio Website</h2>
+        <p>Responsive portfolio organized into <code>css/</code>, <code>js/</code>, and <code>images/</code> folders with dark/light theme toggle, skills, projects, and contact form.</p>
+        <a href="practical5/index.html">Open Practical 5 &rarr;</a>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Srijan Singh &bull; <a href="https://github.com/srijansingh966-cmyk" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+  </footer>
+
+</body>
+</html>

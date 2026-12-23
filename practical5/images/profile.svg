@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Portrait avatar of Srijan Singh">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="55%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <circle cx="160" cy="160" r="156"/>
+    </clipPath>
+  </defs>
+  <circle cx="160" cy="160" r="158" fill="url(#bg)" stroke="#ffffff" stroke-width="4"/>
+  <g clip-path="url(#clip)">
+    <circle cx="65" cy="70" r="55" fill="#ffffff" opacity="0.08"/>
+    <circle cx="260" cy="240" r="70" fill="#ffffff" opacity="0.08"/>
+    <path d="M56 320 C62 245, 110 218, 160 218 C210 218, 258 245, 264 320 Z" fill="#0f172a"/>
+    <path d="M132 218 L160 258 L188 218 Z" fill="#e2e8f0"/>
+    <path d="M153 235 L167 235 L172 290 L160 304 L148 290 Z" fill="#38bdf8"/>
+    <rect x="140" y="182" width="40" height="44" rx="14" fill="#d9a074"/>
+    <ellipse cx="103" cy="142" rx="10" ry="15" fill="#d9a074"/>
+    <ellipse cx="217" cy="142" rx="10" ry="15" fill="#d9a074"/>
+    <rect x="106" y="76" width="108" height="122" rx="52" fill="#e6b086"/>
+    <path d="M104 128 C100 84, 126 56, 162 56 C198 56, 222 82, 216 128 C212 104, 198 94, 180 96 C158 98, 134 90, 118 106 C112 112, 108 119, 104 128 Z" fill="#1e293b"/>
+    <path d="M126 124 Q138 118 150 123" stroke="#1e293b" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M170 123 Q182 118 194 124" stroke="#1e293b" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <rect x="122" y="130" width="32" height="22" rx="7" fill="#ffffff" fill-opacity="0.16" stroke="#0f172a" stroke-width="3.5"/>
+    <rect x="166" y="130" width="32" height="22" rx="7" fill="#ffffff" fill-opacity="0.16" stroke="#0f172a" stroke-width="3.5"/>
+    <line x1="154" y1="140" x2="166" y2="140" stroke="#0f172a" stroke-width="3.5"/>
+    <circle cx="138" cy="141" r="4.5" fill="#0f172a"/>
+    <circle cx="182" cy="141" r="4.5" fill="#0f172a"/>
+    <circle cx="140" cy="139" r="1.4" fill="#ffffff"/>
+    <circle cx="184" cy="139" r="1.4" fill="#ffffff"/>
+    <path d="M160 144 Q156 158 160 162 Q165 162 164 158" stroke="#c48a5f" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M142 174 Q160 187 178 174" stroke="#7c2d12" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
