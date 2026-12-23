@@ -57,14 +57,23 @@ web-dev-lab-set-c/
 
 ## Push to GitHub
 
-1. Create a new public repository on GitHub (e.g., `web-dev-lab-set-c`).
-2. Run:
+Repository: `https://github.com/srijansingh966-cmyk/web-practical.git`
 
 ```powershell
-git remote add origin https://github.com/srijansingh966-cmyk/web-dev-lab-set-c.git
+git remote add origin https://github.com/srijansingh966-cmyk/web-practical.git
 git branch -M main
 git push -u origin main
 ```
+
+## Public Submission Links
+
+- **Repository:** https://github.com/srijansingh966-cmyk/web-practical
+- **Practical 1 (Personal Profile):** https://github.com/srijansingh966-cmyk/web-practical/blob/main/practical1.html
+- **Practical 2 (College Fest Page):** https://github.com/srijansingh966-cmyk/web-practical/blob/main/practical2.html
+- **Practical 3 (Product Showcase CSS):** https://github.com/srijansingh966-cmyk/web-practical/blob/main/practical3.html
+- **Practical 4 (Student Marks Calculator JS):** https://github.com/srijansingh966-cmyk/web-practical/blob/main/practical4.html
+- **Practical 5 (Personal Portfolio Website):** https://github.com/srijansingh966-cmyk/web-practical/tree/main/practical5
+- **Live Site (after enabling GitHub Pages):** https://srijansingh966-cmyk.github.io/web-practical/
 
 ## Deploy (Netlify / Vercel / GitHub Pages)
 
